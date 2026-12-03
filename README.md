@@ -1,11 +1,10 @@
 #### CN
-## Hi 这里是焕晨HChen！ 👋
-### 欢迎你来到焕晨的GitHub主页！
+## Hi 这里是 焕晨HChen！ 👋
+### 欢迎你来到焕晨的 GitHub 主页！
 #### 既然如此那就简单自我介绍一下叭：
 - 国籍：中国。
 - 年龄&性别：保密哦。
 - 是文科生！代码只是兴趣哦！
-- 目前略懂的语言：Java，Shell。
 
 #### 扩列&联系方式: 
 - Email: xhc-xh@qq.com
@@ -18,7 +17,6 @@
 - Nationality: China.
 - Age & Gender: Confidential.
 - It's a liberal arts student, Code is just an interest!
-- Code I know a little at present: Java, Shell.
 
 #### Contact information:
 - Email: xhc-xh@qq.com
